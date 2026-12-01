@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 12,
-  "issued_on": "2026-11-07",
+  "version": 13,
+  "issued_on": "2026-12-01",
   "models": [
     {
       "provider": "qwen",
@@ -221,7 +221,7 @@
       "evidence": {
         "kind": "freeTier",
         "source": "https://ai.google.dev/gemini-api/docs/pricing and https://ai.google.dev/gemini-api/docs/models",
-        "verified_on": "2026-10-17",
+        "verified_on": "2026-12-01",
         "quota": "rate limited; shown per project in AI Studio",
         "spend_guard": "ownerConfirmed",
         "expiry": null,
@@ -287,7 +287,7 @@
       "evidence": {
         "kind": "freeTier",
         "source": "https://ai.google.dev/gemini-api/docs/pricing and https://ai.google.dev/gemini-api/docs/models",
-        "verified_on": "2026-10-17",
+        "verified_on": "2026-12-01",
         "quota": "rate limited; shown per project in AI Studio",
         "spend_guard": "ownerConfirmed",
         "expiry": null,
@@ -353,7 +353,7 @@
       "evidence": {
         "kind": "freeTier",
         "source": "https://ai.google.dev/gemini-api/docs/pricing and https://ai.google.dev/gemini-api/docs/models",
-        "verified_on": "2026-10-17",
+        "verified_on": "2026-12-01",
         "quota": "rate limited; shown per project in AI Studio",
         "spend_guard": "ownerConfirmed",
         "expiry": null,
@@ -551,7 +551,7 @@
       "evidence": {
         "kind": "free",
         "source": "https://openrouter.ai/docs/faq and https://openrouter.ai/api/v1/models (pricing of zero)",
-        "verified_on": "2026-10-17",
+        "verified_on": "2026-12-01",
         "quota": "50 requests a day (1,000 with purchased credits)",
         "spend_guard": "none",
         "expiry": null,
@@ -584,7 +584,7 @@
       "evidence": {
         "kind": "free",
         "source": "https://openrouter.ai/docs/faq and https://openrouter.ai/api/v1/models (pricing of zero)",
-        "verified_on": "2026-10-17",
+        "verified_on": "2026-12-01",
         "quota": "50 requests a day (1,000 with purchased credits)",
         "spend_guard": "none",
         "expiry": null,
@@ -683,7 +683,7 @@
       "evidence": {
         "kind": "free",
         "source": "https://docs.z.ai/guides/overview/pricing and https://docs.z.ai/legal-agreement/privacy-policy",
-        "verified_on": "2026-10-17",
+        "verified_on": "2026-12-01",
         "quota": "free models; limits are on the account",
         "spend_guard": "none",
         "expiry": null,
@@ -716,7 +716,7 @@
       "evidence": {
         "kind": "free",
         "source": "https://docs.z.ai/guides/overview/pricing and https://docs.z.ai/legal-agreement/privacy-policy",
-        "verified_on": "2026-10-17",
+        "verified_on": "2026-12-01",
         "quota": "free models; limits are on the account",
         "spend_guard": "none",
         "expiry": null,
