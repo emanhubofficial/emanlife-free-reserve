@@ -2,52 +2,52 @@
   "schema": 1,
   "models": {
     "qwen/qwen3-max": {
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "qwen/qwen3-coder-plus": {
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "qwen/qwen3-coder-flash": {
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "qwen/qwen-plus": {
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "qwen/qwen-flash": {
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "qwen/qwen-turbo": {
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "gemini/gemini-3.8-flash": {
-      "confirmed_streak": 51,
+      "confirmed_streak": 52,
       "absent": 0,
       "not_free": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "gemini/gemini-3.7-flash": {
-      "absent": 51,
+      "absent": 52,
       "first_bad": "2026-10-17",
       "confirmed_streak": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "gemini/gemini-3.6-flash": {
-      "confirmed_streak": 51,
+      "confirmed_streak": 52,
       "absent": 0,
       "not_free": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "gemini/gemini-3.5-flash": {
-      "absent": 51,
+      "absent": 52,
       "first_bad": "2026-10-17",
       "confirmed_streak": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "gemini/gemini-3.5-flash-lite": {
-      "confirmed_streak": 51,
+      "confirmed_streak": 52,
       "absent": 0,
       "not_free": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "nvidia/nvidia/nemotron-3-super-120b-a12b": {
       "confirmed_streak": 30,
@@ -70,59 +70,59 @@
     "agnes/agnes-3.0-flash": {
       "confirmed_streak": 0,
       "absent": 0,
-      "not_free": 37,
-      "last_run": "2026-12-07",
+      "not_free": 38,
+      "last_run": "2026-12-08",
       "first_bad": "2026-10-31"
     },
     "openrouter/nvidia/nemotron-3-super-120b-a12b:free": {
       "confirmed_streak": 0,
-      "absent": 41,
+      "absent": 42,
       "not_free": 0,
-      "last_run": "2026-12-07",
+      "last_run": "2026-12-08",
       "first_bad": "2026-10-27"
     },
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": {
-      "confirmed_streak": 51,
+      "confirmed_streak": 52,
       "absent": 0,
       "not_free": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "openrouter/google/gemma-4-31b-it:free": {
-      "confirmed_streak": 51,
+      "confirmed_streak": 52,
       "absent": 0,
       "not_free": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "openrouter/qwen/qwen3.8-27b:free": {
-      "absent": 51,
+      "absent": 52,
       "first_bad": "2026-10-17",
       "confirmed_streak": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "openrouter/thinkingmachines/inkling:free": {
       "confirmed_streak": 0,
-      "absent": 32,
+      "absent": 33,
       "not_free": 0,
-      "last_run": "2026-12-07",
+      "last_run": "2026-12-08",
       "first_bad": "2026-11-05"
     },
     "zai/glm-4.7-flash": {
-      "confirmed_streak": 51,
+      "confirmed_streak": 52,
       "absent": 0,
       "not_free": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     },
     "zai/glm-4.5-flash": {
-      "confirmed_streak": 51,
+      "confirmed_streak": 52,
       "absent": 0,
       "not_free": 0,
-      "last_run": "2026-12-07"
+      "last_run": "2026-12-08"
     }
   },
   "sources": {
     "openrouter": {
-      "size": 464,
-      "last_ok": "2026-12-07"
+      "size": 475,
+      "last_ok": "2026-12-08"
     },
     "nvidia": {
       "size": 83,
@@ -130,20 +130,20 @@
     },
     "gemini-models": {
       "size": 167,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     },
     "gemini-pricing": {
       "size": 127,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     },
     "zai": {
       "size": 61,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     },
     "agnes": {
-      "size": 120139,
-      "last_ok": "2026-12-07"
+      "size": 130044,
+      "last_ok": "2026-12-08"
     }
   },
-  "last_run": "2026-12-07"
+  "last_run": "2026-12-08"
 }
