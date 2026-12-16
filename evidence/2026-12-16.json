@@ -12,11 +12,6 @@
     },
     {
       "kind": "new_free_model",
-      "model": "openrouter/meta/muse-ember-1.1:free",
-      "detail": "newly listed as free (context 1048576); never added automatically"
-    },
-    {
-      "kind": "new_free_model",
       "model": "openrouter/~recursive/flint-latest:free",
       "detail": "newly listed as free (context 262144); never added automatically"
     },
@@ -197,11 +192,11 @@
     },
     "gemini-models": {
       "ok": true,
-      "size": 172
+      "size": 171
     },
     "gemini-pricing": {
       "ok": true,
-      "size": 128
+      "size": 116
     },
     "zai": {
       "ok": true,
